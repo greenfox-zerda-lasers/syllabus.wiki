@@ -1,4 +1,4 @@
-# Week 7 - JavaScript
+# JavaScript
 
 ## Project
 Gallery
