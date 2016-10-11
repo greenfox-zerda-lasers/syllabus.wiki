@@ -2,11 +2,11 @@
 Learn how to use the tools.
 
 ## Days
- - [Introduction](1-introduction)
+ - [Introduction](greenfox-zerda-lasers/syllabus/tree/master/week-01/1-introduction)
  - Team building :)
- - [Command-line, GIT](3-command-line)
- - [HTML, CSS](4-html-css)
- - [Create own CV](5-cv)
+ - [Command-line, GIT](greenfox-zerda-lasers/syllabus/tree/master/week-01/3-command-line)
+ - [HTML, CSS](greenfox-zerda-lasers/syllabus/tree/master/week-01/4-html-css)
+ - [Create own CV](greenfox-zerda-lasers/syllabus/tree/master/week-01/5-cv)
 
 ## Expected skills till end of the week
  - Create, open, modify files using the editor
