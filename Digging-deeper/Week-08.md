@@ -7,7 +7,7 @@
 - REST
 
 ## Project
-![Todo mockup](todo-mockup.png)
+![Todo mockup](Digging-deeper/week-08/todo-mockup.png)
 
 ### Check out the API docs
 - https://todo-docs.herokuapp.com/docs/#!/default
