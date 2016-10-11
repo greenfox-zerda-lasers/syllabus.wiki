@@ -10,7 +10,7 @@ Gallery
 
 ## Demo description
 Create a fully functional image gallery using HTML, CSS and JavaScript
-![Gallery mockup](gallery_mockup.png)
+![Gallery mockup](Digging-deeper/week-07/gallery_mockup.png)
 
 ### Features (must have)
 - valid html, css, js
