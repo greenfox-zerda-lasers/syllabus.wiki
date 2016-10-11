@@ -1,4 +1,4 @@
-# Week 1 - Basics and Tools
+# Basics and Tools
 Learn how to use the tools.
 
 ## Days
