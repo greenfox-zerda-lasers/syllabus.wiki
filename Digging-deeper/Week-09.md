@@ -1,4 +1,4 @@
-# Week 9 - Backend and Databases
+# Backend and Databases
 - Backend, API
 - MySQL
 - Todo app with MySQL
