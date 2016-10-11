@@ -1,4 +1,4 @@
-# Week 4 - Advanced Programming (Python)
+# Advanced Programming (Python)
 
 ## Project
 - Drawing Fractals with TKinter Canvas
