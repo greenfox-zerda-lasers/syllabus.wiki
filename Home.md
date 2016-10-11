@@ -11,7 +11,9 @@ In this section we introduce the basics of web programming, like HTML, CSS, Pyth
 ### Digging deeper
 We meet advanced concepts, like the DOM, REST API-s, SQL databases and architecture of MVC apps. 
 
-### Project section
+### Project phase
 Our students form working groups and they are working independently with mentor supervision on and interesting project.
 
 That's it
+
+¯\_(ツ)_/¯
