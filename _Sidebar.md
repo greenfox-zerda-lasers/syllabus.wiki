@@ -15,4 +15,4 @@
 * [Week 10](/greenfox-zerda-lasers/syllabus/wiki/Week-10)
 
 ###Project phase
-* [Week 10](/greenfox-zerda-lasers/syllabus/wiki/Project-phase)
+* [Week 11-17](/greenfox-zerda-lasers/syllabus/wiki/Project-phase)
