@@ -1,4 +1,4 @@
-# Week 6 - Project
+# Project
  
 ## Project for the week
  
