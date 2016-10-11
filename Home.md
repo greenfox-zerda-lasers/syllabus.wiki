@@ -13,3 +13,5 @@ We meet advanced concepts, like the DOM, REST API-s, SQL databases and architect
 
 ### Project section
 Our students form working groups and they are working independently with mentor supervision on and interesting project.
+
+That's it
