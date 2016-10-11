@@ -73,24 +73,24 @@ This is a hero based walking on tiles and killing monsters type of game. Heroes 
 ##### Tile
  - Given a terminal opened in the project directory
  - When the game is runned by executing `python main.py`
- - Then it should show a tile like this: ![floor.png](assets/floor.png)
+ - Then it should show a tile like this: ![floor.png](week-06/floor.png)
  
 ##### Map
  - Given a terminal opened in the project directory
- - When the game is runned by executing `python main.py`
- - Then it should show a map of tile like this: ![floor map](floor-map.png)
+ - When the game is runned by executing `python mai/n.py`
+ - Then it should show a map of tile like this: ![floor map](week-06/floor-map.png)
  
 ##### Walls
  - Given the launched game
  - When the map is rendered on the screen
- - Then it should show floor ![wall.png](assets/wall.png) and wall type tiles as well: ![full map](full-map.png)
+ - Then it should show floor ![wall.png](week-06/wall.png) and wall type tiles as well: ![full map](week-06/full-map.png)
  
 ##### Hero
  - Given the launched game
  - When the map is rendered on the screen
- - Then it should show a hero on the top-left corner: ![hero](assets/hero-down.png) 
+ - Then it should show a hero on the top-left corner: ![hero](week-06/hero-down.png) 
 
- ![hero map](hero-map.png)
+ ![hero map](week-06/hero-map.png)
 
 ##### Move down
  - Given the launched game
@@ -106,10 +106,10 @@ This is a hero based walking on tiles and killing monsters type of game. Heroes 
  - Given the launched game
  - When the hero is moved by the arrow keys
  - Then the hero should face the direction where he went
-    - Up: ![up](assets/hero-up.png)
-    - Right: ![down](assets/hero-right.png)
-    - Down: ![down](assets/hero-down.png)
-    - Left: ![down](assets/hero-left.png)
+    - Up: ![up](week-06/hero-up.png)
+    - Right: ![down](week-06/hero-right.png)
+    - Down: ![down](week-06/hero-down.png)
+    - Left: ![down](week-06/hero-left.png)
 
 ##### Map boundaries
  - Given the hero on any edge of the map
@@ -124,12 +124,12 @@ This is a hero based walking on tiles and killing monsters type of game. Heroes 
 ##### Skeletons
  - Give the launched game
  - When the map is rendered on the screen
- - Then 3 skeletons ![assets/skeleton.png](assets/skeleton.png) should be on the map, somewhere on floor type tiles
+ - Then 3 skeletons ![week-06/skeleton.png](week-06/skeleton.png) should be on the map, somewhere on floor type tiles
 
 ##### Boss
  - Give the launched game
  - When the map is rendered on the screen
- - Then a boss ![assets/boss.png](assets/boss.png) should be on the map, somewhere on floor type tiles
+ - Then a boss ![week-06/boss.png](week-06/boss.png) should be on the map, somewhere on floor type tiles
 
 ##### Stats
  - Give the launched game
