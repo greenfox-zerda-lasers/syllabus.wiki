@@ -1,4 +1,4 @@
-# Week 2 - Sitebuilding
+# Sitebuilding
 How to create webpages.
 
 ## Days
