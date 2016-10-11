@@ -1,4 +1,4 @@
-# Week 3 - Basics of Programming (Python)
+# Basics of Programming (Python)
 Create simple programs that run in the terminal
 
 ## Expected skills till end of the week
