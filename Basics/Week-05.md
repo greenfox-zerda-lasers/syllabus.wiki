@@ -1,4 +1,4 @@
-# Week 5 - Higher concepts in Programming
+# Higher concepts in Programming
 
 ## Project
 Command line Todo App
