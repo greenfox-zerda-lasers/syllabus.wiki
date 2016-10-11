@@ -1,4 +1,4 @@
-# Week 10 - Full Stack project
+# Full Stack project
 
 ## Materials for Monday
 
