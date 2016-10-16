@@ -2,7 +2,7 @@
 *Learn how to use the tools.*
 
 ## Days
- - Monday: [Introduction](/greenfox-zerda-lasers/syllabus/tree/master/week-01/1-introduction), [Your first website](https://github.com/greenfox-academy/teaching-materials/tree/master/tools-and-coding/first-website)
+ - Monday: [Introduction](/greenfox-zerda-lasers/syllabus/wiki/Introduction), [Your first website](https://github.com/greenfox-academy/teaching-materials/tree/master/tools-and-coding/first-website)
  - Tuesday: Team building
  - Wednesday: [Command-line, GIT](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/command-line)
  - Thursday: [HTML, CSS](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/html-css)
