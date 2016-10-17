@@ -37,11 +37,10 @@
   - 1 coach
 - Assignments
   - Every day 1-2 hours of videos and articles
-- Exams (5)
+- Exams (4)
   - Site building
-  - Python basics
-  - JavaScript basics
-  - Advanced Concepts
+  - Python
+  - JavaScript
   - Final
 - Lightning talks
 - Groups
