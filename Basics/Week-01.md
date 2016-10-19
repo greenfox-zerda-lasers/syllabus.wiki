@@ -6,7 +6,7 @@
  - Tuesday: Team building
  - Wednesday: [Command-line, GIT](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/command-line)
  - Thursday: [HTML, CSS](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/html-css)
- - Friday: [Create your own CV](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/cv)
+ - Friday: [CSS deeper](https://github.com/greenfox-academy/teaching-materials/tree/master/tools-and-coding/css-deeper) and the project: [Create your own CV](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/project-cv)
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
