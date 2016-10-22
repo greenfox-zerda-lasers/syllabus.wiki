@@ -17,7 +17,7 @@ The competences that you are expected to master this week:
  - Clean CSS
  - Semantic HTML
 
-### [Detailed list of knowledge and skills for the Advanced HTML & CSS module](https://github.com/greenfox-academy/teaching-materials/blob/master/html-css/knowledge-skills-css.md)
+### [Detailed list of knowledge and skills for the Advanced HTML & CSS module](https://github.com/greenfox-academy/teaching-materials/blob/master/html-css/knowledge-skills.md)
 
 ## Project for the week
 Building a Wikipedia article's frontend, to practice basic layout, styling and semantic structure in HTML and CSS
