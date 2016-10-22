@@ -2,20 +2,20 @@
 How to create webpages.
 
 ## Days
-- Monday: [%CSS Layout%](https://github.com/greenfox-academy/teaching-materials/tree/master/html-css/css-layout)
-- Tuesday: [%Forms%](#)
-- Wednesday: [%Advanced CSS Colors and styling%](#), start the [%Project: Wikipedia article%](#)
-- Thursday: [%CSS Animation%](#) and [%Clean CSS%](#)
-- Friday: [%Semantics and Metadata%](#)
+- Monday: [CSS Layout](https://github.com/greenfox-academy/teaching-materials/tree/master/html-css/css-layout)
+- Tuesday: [Forms](#)
+- Wednesday: [Advanced CSS Colors and styling](#), start the [Project: Wikipedia article](#)
+- Thursday: [CSS Animation](#) and [Clean CSS](#)
+- Friday: [Semantics and Metadata](#)
 
 ## Knowledge & Skills
 The competences that you are expected to master this week:
- - %CSS Layout%
- - %Pseudo elements%
- - %HTML Forms%
- - %CSS Colors and styling%
- - %Clean CSS%
- - %Semantic HTML%
+ - CSS Layout
+ - Pseudo elements
+ - HTML Forms
+ - CSS Colors and styling
+ - Clean CSS
+ - Semantic HTML
 
 ### [Detailed list of knowledge and skills for the Advanced HTML & CSS module](https://github.com/greenfox-academy/teaching-materials/blob/master/html-css/knowledge-skills-css.md)
 
