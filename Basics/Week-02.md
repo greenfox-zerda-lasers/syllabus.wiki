@@ -2,43 +2,22 @@
 How to create webpages.
 
 ## Days
-- [Layout](1-layout)
-- [Forms](2-forms)
-- [Advanced CSS](3-advanced-css)
-- [Project 1](4-project)
-- [Project 2](5-project)
- 
-## Expected skills till end of the week
- - Layout elements in a build:
-   - box-sizing 
-   - display
-   - float
-   - clear
-   - flex-box
-   - z-index
-   - position
-   - overflow
- - Understand pseudo elements
- - Form:
-   - `<input>` elements 
-   - `type` attribute
-   - `name` attribute
-   - `<form>` element and it's attributes
-   - `<label>`, `<textarea>` 
-   - form validation
- - Colors and styling:
-   - colors
-   - opacity
-   - gradients
-   - box-shadow
-   - outline
-   - transition
- - Write clean CSS file 
- - Write semantic HTML file (SEO)
+- Monday: [%CSS Layout%](https://github.com/greenfox-academy/teaching-materials/tree/master/html-css/css-layout)
+- Tuesday: [%Forms%](#)
+- Wednesday: [%Advanced CSS Colors and styling%](#), start the [%Project: Wikipedia article%](#)
+- Thursday: [%CSS Animation%](#) and [%Clean CSS%](#)
+- Friday: [%Semantics and Metadata%](#)
 
-## Project
-Build two Wikipedia pages in HTML + CSS
- - https://en.wikipedia.org/wiki/Margaret_Hamilton_(scientist)
+## Knowledge & Skills
+The competences that you are expected to master this week:
+ - %CSS Layout%
+ - %Pseudo elements%
+ - %HTML Forms%
+ - %CSS Colors and styling%
+ - %Clean CSS%
+ - %Semantic HTML%
 
-## Demo description
+### [Detailed list of knowledge and skills for the Advanced HTML & CSS module](https://github.com/greenfox-academy/teaching-materials/blob/master/html-css/knowledge-skills-css.md)
+
+## Project for the week
 Building a Wikipedia article's frontend, to practice basic layout, styling and semantic structure in HTML and CSS
