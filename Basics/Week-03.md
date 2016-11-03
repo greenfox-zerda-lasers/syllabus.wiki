@@ -4,7 +4,7 @@ Create simple programs that run in the terminal
 ## Materials for the week:
 
  - Day 1: [Expressions and control flow](https://github.com/greenfox-academy/teaching-materials/tree/master/python/basics/expressions-control-flow)
- - Day 2: [Functions and data structures](https://github.com/greenfox-academy/teaching-materials/tree/master/python/basics/functions-data-structures)
+ - Day 2: [Functions and data structures](https://github.com/greenfox-academy/teaching-materials/tree/master/python/basics/functions-data-structures) [Algorithm notation](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-basics/algorithm-notation)
  - Day 3: OO Class
 
 ## Expected skills till end of the week
