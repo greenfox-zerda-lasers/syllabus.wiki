@@ -6,8 +6,8 @@
 ## Days
 - [IO | Modules | PIP](https://github.com/greenfox-academy/teaching-materials/tree/master/python/IO-PIP-modules)
 - Code Review
-- Graphics
-- Recursion
+- [Graphics](https://github.com/greenfox-academy/teaching-materials/tree/master/python/graphics)
+- [Recursion](https://github.com/greenfox-academy/teaching-materials/tree/master/python/recursion)
 - Fractals
 
 ## Demo description
