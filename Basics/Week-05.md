@@ -4,7 +4,7 @@
 Command line Todo App
 
 ## Days
-- TDD
+- [TDD](https://github.com/greenfox-academy/teaching-materials/tree/master/python/tdd-first-problems)
 - Dojo
 - Exceptions
 - Design patterns
