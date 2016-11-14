@@ -5,7 +5,7 @@ Command line Todo App
 
 ## Days
 - [TDD](https://github.com/greenfox-academy/teaching-materials/tree/master/python/tdd-first-problems)
-- OO recap
+- [OO recap and refactoring](https://github.com/greenfox-academy/teaching-materials/tree/master/python/oo-deeper)
 - Exceptions
 - Design patterns
 - Project: Todo app
