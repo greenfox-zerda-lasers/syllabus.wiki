@@ -6,9 +6,9 @@ Command line Todo App
 ## Days
 - [TDD](https://github.com/greenfox-academy/teaching-materials/tree/master/python/tdd-first-problems)
 - [OO recap and refactoring](https://github.com/greenfox-academy/teaching-materials/tree/master/python/oo-deeper)
-- Exceptions
+- [Exceptions](https://github.com/greenfox-academy/teaching-materials/tree/master/python/exceptions)
 - Design patterns
-- Project: Todo app
+- [Project: Todo app](https://github.com/greenfox-academy/teaching-materials/tree/master/python/project-todo-app)
 
 ## Demo descriptions
-Understanding the concept of unit testing and TDD. Creating a minimal command line app for managing todos.
+Understanding the concept of unit testing and TDD. Creating a command line app for managing todos.
