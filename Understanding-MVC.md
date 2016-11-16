@@ -1,6 +1,8 @@
-### Start here
-[Intro to MVC - Lynda.com](https://www.youtube.com/watch?v=AqWbBiR9CNk) - 2:37
-[Elementary Model View Controller - MVC - by Example (web focused)](https://www.youtube.com/watch?v=LiBdzE_DJn4) - 6:26
+### Things to watch
+| Material | Time |
+|:---------|-----:|
+|[Intro to MVC - Lynda.com](https://www.youtube.com/watch?v=AqWbBiR9CNk) | 2:37 |
+|[Elementary Model View Controller - MVC - by Example (web focused)](https://www.youtube.com/watch?v=LiBdzE_DJn4) | 6:26 |
 
 ### Reading
 https://code.tutsplus.com/tutorials/mvc-for-noobs--net-10488 (Till the framework example)
