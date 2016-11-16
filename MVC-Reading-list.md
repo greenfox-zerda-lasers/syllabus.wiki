@@ -1,5 +1,3 @@
-# MVC reading list
-
 ### Start here
 [Intro to MVC - Lynda.com](https://www.youtube.com/watch?v=AqWbBiR9CNk) - 2:37
 [Elementary Model View Controller - MVC - by Example (web focused)](https://www.youtube.com/watch?v=LiBdzE_DJn4) - 6:26
