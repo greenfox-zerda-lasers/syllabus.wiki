@@ -5,7 +5,7 @@ TkWanderer Game
 
 ## Days
 - [Clean Code](https://github.com/greenfox-academy/teaching-materials/tree/master/clean-code/meaningful-names)
-- Training Day / Coding Dojo
+- Training Day / [Coding Dojo](https://github.com/greenfox-academy/teaching-materials/tree/master/coding-dojo)
 - [Project: TkWanderer](https://github.com/greenfox-academy/teaching-materials/tree/master/python/project-tkwanderer)
 - [Project: TkWanderer](https://github.com/greenfox-academy/teaching-materials/tree/master/python/project-tkwanderer)
 - [Project: TkWanderer](https://github.com/greenfox-academy/teaching-materials/tree/master/python/project-tkwanderer)
