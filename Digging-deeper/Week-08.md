@@ -17,6 +17,12 @@
   - this
   - prototype
   - new
+- Higher order functions
+  - map
+  - filter
+  - every
+  - forEach
+  - reduce
 - Asynchronous JavaScript
   - callbacks
 - XHR
