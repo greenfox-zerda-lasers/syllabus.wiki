@@ -16,3 +16,6 @@
 
 ###Project phase
 * [Week 11-17](/greenfox-zerda-lasers/syllabus/wiki/Project-phase)
+
+###Exam
+* [Exam requirements](/greenfox-zerda-lasers/syllabus/wiki/Exam-Requirements)

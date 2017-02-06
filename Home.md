@@ -12,3 +12,6 @@ We meet a new language, JavaScript, and advanced concepts, like the DOM, REST AP
 
 ### Project phase
 We form working groups that are working independently with mentor supervision on a lifelike project.
+
+## Final exam
+At the end of the course we go through the expected [Competency list for the final exam](/greenfox-zerda-lasers/syllabus/wiki/Exam-Requirements) based on your code crafted in these 4 months.
