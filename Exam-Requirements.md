@@ -1,7 +1,6 @@
 # Final exam requirements
 
 The student, on their own, is able to:
-*
 - Follow indentation and coding styleguides in their code
 - Use and set up linters
 - Create variables, functions, objects in JavaScript based on a given specification
