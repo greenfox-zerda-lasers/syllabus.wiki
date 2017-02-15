@@ -55,7 +55,7 @@ The student, on their own, is able to:
   - Split bigger functions to smaller ones
   - Separate functions to different files
   - Point out code smells
-- Name 3 design patterns
+**- Name 3 design patterns**
 - Understand how the internet works
   - Name the parts of an URL
   - Name a few protocols/technologies in connection with network communication
